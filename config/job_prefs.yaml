@@ -1,0 +1,103 @@
+search:
+  keywords:
+    - "Software Engineer"
+    - "Full Stack Developer"
+    - "Backend Developer"
+    - "Node.js Developer"
+    - "Senior Software Engineer"
+  locations:
+    - "India"
+    # - "United Kingdom"
+    # - "Germany"
+    # - "Netherlands"
+    # - "Singapore"
+    # - "Ireland"
+  remote_only: false
+  easy_apply_only: true
+
+filters:
+  experience_level:
+    - "Associate"
+    - "Mid-Senior level"
+  job_type:
+    - "Full-time"
+
+limits:
+  max_applications_per_run: 30
+  max_applications_per_day: 50
+  delay_between_applications_sec: 30
+
+blacklist:
+  companies: []
+  keywords_in_title:
+    - "intern"
+    - "unpaid"
+    - "junior"
+    - "fresher"
+
+# At least ONE of these must appear in the job title or description
+relevance:
+  must_match_one:
+    - "software engineer"
+    - "software developer"
+    - "full stack"
+    - "java"
+    - "spring boot"
+    - "ai agent"
+    - "docker"
+    - "kubernetes"
+    - "mongodb"
+    - "sql"
+    - "mysql"
+    - "fullstack"
+    - "backend"
+    - "back-end"
+    - "node.js"
+    - "nodejs"
+    - "react"
+    - "python"
+    - "typescript"
+    - "javascript"
+    - "ai"
+    - "machine learning"
+    - "llm"
+    - "generative ai"
+    - "artificial intelligence"
+    - "nestjs"
+    - "next.js"
+    - "nextjs"
+    - "kafka"
+    - "microservices"
+    - "api"
+    - "aws"
+    - "cloud"
+
+  # If ANY of these appear in the description → skip the job
+  exclude_if_found:
+    - ".net"
+    - "c#"
+    - "asp.net"
+    - "vb.net"
+    - "dotnet"
+    - "cobol"
+    - "mainframe"
+    - "fortran"
+    - "abap"
+    - "sap"
+    - "delphi"
+    - "pascal"
+    - "perl"
+    - "cold fusion"
+    - "coldfusion"
+    - "powerbuilder"
+    - "visual basic"
+    - "vba"
+    - "sharepoint"
+    - "siebel"
+    - "android"
+    - "kotlin"
+    - "ios developer"
+    - "flutter"
+    - "react native"
+    - "swift"
+    - "objective-c"

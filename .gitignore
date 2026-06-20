@@ -1,0 +1,13 @@
+.env
+data/jobs.db
+data/learned_qa.json
+cookies.json
+browser_profile/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+resume.pdf
+*.pdf
+logs/
+venv/

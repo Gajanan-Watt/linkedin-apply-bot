@@ -1,0 +1,14 @@
+Dear Hiring Manager,
+
+I am excited to apply for the {{job_title}} position at {{company_name}}. With X years of professional experience building full-stack and backend systems, I am confident I can make an immediate impact on your team.
+
+[Describe your background here — current company, role, and key achievements]
+
+My core stack is [YOUR_PRIMARY_SKILLS], with strong hands-on experience in [YOUR_SECONDARY_SKILLS]. I am comfortable owning features end-to-end — from API design to frontend integration and cloud deployment.
+
+I would love the opportunity to bring this experience to {{company_name}} and contribute to your engineering goals.
+
+Best regards,
+YOUR_FULL_NAME
+YOUR_EMAIL | YOUR_PHONE
+YOUR_LINKEDIN_URL | YOUR_PORTFOLIO_URL

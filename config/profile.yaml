@@ -1,0 +1,279 @@
+personal:
+  name: "YOUR_FULL_NAME"
+  email: "YOUR_EMAIL@example.com"
+  phone: "+91YOUR_PHONE_NUMBER"
+  location: "YOUR_CITY, YOUR_COUNTRY"
+  linkedin_url: "https://linkedin.com/in/YOUR_LINKEDIN_HANDLE"
+  github_url: "https://github.com/YOUR_GITHUB_USERNAME"
+  portfolio_url: "https://YOUR_PORTFOLIO_URL"
+
+work_authorization:
+  authorized: true
+  require_sponsorship: false  # false for India, true for international — handled in code
+
+experience:
+  total_years: 6           # Update to your actual years
+  current_company: "YOUR_CURRENT_COMPANY"
+  current_role: "YOUR_CURRENT_ROLE"
+  skills:
+    # Update each value to your actual years of experience with that skill
+    javascript: 6
+    typescript: 6
+    nodejs: 6
+    reactjs: 6
+    python: 5
+    nestjs: 5
+    redis: 5
+    kafka: 5
+    nextjs: 5
+    angular: 5
+    mongodb: 5
+    mysql: 5
+    docker: 5
+    kubernetes: 5
+    aws: 5
+    graphql: 6
+    genai: 3
+    openai: 3
+    llm: 3
+    langchain: 2
+    sql: 6
+    postgresql: 5
+    git: 6
+    restapi: 6
+    microservices: 5
+
+education:
+  degree: "YOUR_DEGREE"           # e.g. "B.Tech", "B.Sc", "M.S."
+  field: "YOUR_FIELD_OF_STUDY"
+  university: "YOUR_UNIVERSITY_NAME"
+  graduation_year: 2019
+  bootcamp: ""                    # Leave empty if not applicable
+
+salary:
+  expected_inr: 3500000   # Expected salary in INR (used for India roles)
+  expected_usd: 150000    # Expected salary in USD (used for international roles)
+  negotiable: true
+
+pre_answered_questions:
+  # ── Contact ─────────────────────────────────────────────
+  - q: "Mobile phone number"
+    a: "YOUR_PHONE_NUMBER"        # digits only, no country code
+  - q: "Phone number"
+    a: "YOUR_PHONE_NUMBER"
+  - q: "Mobile number"
+    a: "YOUR_PHONE_NUMBER"
+  - q: "Phone"
+    a: "YOUR_PHONE_NUMBER"
+
+  # ── CTC / Salary ─────────────────────────────────────────
+  - q: "Current CTC"
+    a: "YOUR_CURRENT_CTC_INR"    # e.g. "2500000"
+  - q: "Current CTC (in LPA)"
+    a: "YOUR_CURRENT_CTC_LPA"    # e.g. "25"
+  - q: "Current salary"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "Current annual salary"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "Expected CTC"
+    a: "YOUR_EXPECTED_CTC_INR"   # e.g. "3500000"
+  - q: "Expected CTC (in LPA)"
+    a: "YOUR_EXPECTED_CTC_LPA"   # e.g. "35"
+  - q: "Expected salary"
+    a: "YOUR_EXPECTED_CTC_INR"
+  - q: "Expected annual salary"
+    a: "YOUR_EXPECTED_CTC_INR"
+  - q: "Desired salary"
+    a: "YOUR_EXPECTED_CTC_INR"
+
+  # ── Notice period ─────────────────────────────────────────
+  - q: "What is your notice period?"
+    a: "30"                       # days
+  - q: "Notice period"
+    a: "30"
+  - q: "Notice period (in days)"
+    a: "30"
+  - q: "Notice period (days)"
+    a: "30"
+  - q: "How many days notice"
+    a: "30"
+  - q: "When can you start?"
+    a: "Within 30 days"
+  - q: "Earliest start date"
+    a: "Within 30 days"
+
+  # ── Experience ────────────────────────────────────────────
+  - q: "How many years of experience do you have?"
+    a: "6"
+  - q: "Years of experience"
+    a: "6"
+  - q: "Total years of experience"
+    a: "6"
+  - q: "Years of work experience"
+    a: "6"
+  - q: "How many years of full-stack development experience"
+    a: "6"
+  - q: "full-stack development experience"
+    a: "6"
+  - q: "full stack development experience"
+    a: "6"
+  - q: "How many years of software development experience"
+    a: "6"
+  - q: "How many years of web development experience"
+    a: "6"
+  - q: "How many years of backend development experience"
+    a: "6"
+  - q: "How many years of frontend development experience"
+    a: "6"
+  - q: "JavaScript experience"
+    a: "6"
+  - q: "TypeScript experience"
+    a: "6"
+  - q: "React experience"
+    a: "6"
+  - q: "Node.js experience"
+    a: "6"
+  - q: "Python experience"
+    a: "4"
+  - q: "AWS experience"
+    a: "3"
+  - q: "Docker experience"
+    a: "3"
+  - q: "Kubernetes experience"
+    a: "2"
+  - q: "MongoDB experience"
+    a: "4"
+  - q: "MySQL experience"
+    a: "4"
+  - q: "Redis experience"
+    a: "4"
+  - q: "Kafka experience"
+    a: "3"
+  - q: "NestJS experience"
+    a: "4"
+
+  # ── Work authorization / relocation / commute ─────────────
+  - q: "Are you willing to relocate?"
+    a: "Yes"
+  - q: "Are you open to hybrid work?"
+    a: "Yes"
+  - q: "Are you open to remote work?"
+    a: "Yes"
+  - q: "Are you willing to work on-site?"
+    a: "Yes"
+  - q: "Are you comfortable commuting"
+    a: "Yes"
+  - q: "commuting to this job"
+    a: "Yes"
+  - q: "comfortable commuting"
+    a: "Yes"
+  - q: "Are you legally authorized to work?"
+    a: "Yes"
+  - q: "Are you authorized to work in India?"
+    a: "Yes"
+  - q: "Are you authorized to work in the UK?"
+    a: "Yes"
+  - q: "Are you authorized to work in the United Kingdom?"
+    a: "Yes"
+  - q: "Are you authorized to work in Germany?"
+    a: "Yes"
+  - q: "Are you authorized to work in the Netherlands?"
+    a: "Yes"
+  - q: "Are you authorized to work in Singapore?"
+    a: "Yes"
+  - q: "Are you authorized to work in Ireland?"
+    a: "Yes"
+  - q: "Are you authorized to work in France?"
+    a: "Yes"
+  - q: "Are you currently employed?"
+    a: "Yes"
+  - q: "immediate joiner"
+    a: "No"
+  - q: "Are you an immediate joiner"
+    a: "No"
+  - q: "serve notice period"
+    a: "Yes"
+
+  # ── Personal / misc ───────────────────────────────────────
+  - q: "Are you 18 years or older?"
+    a: "Yes"
+  - q: "Have you ever been convicted of a felony?"
+    a: "No"
+  - q: "Have you worked in an agile environment?"
+    a: "Yes"
+  - q: "Gender"
+    a: "Male"                     # Update to your preferred answer
+  - q: "Highest level of education"
+    a: "Bachelor's degree"
+  - q: "Degree"
+    a: "Bachelor's degree"
+  - q: "Are you comfortable with JavaScript?"
+    a: "Yes"
+  - q: "Are you comfortable with TypeScript?"
+    a: "Yes"
+  - q: "Are you comfortable with React?"
+    a: "Yes"
+  - q: "Are you comfortable with Node.js?"
+    a: "Yes"
+  - q: "Do you have experience with AWS?"
+    a: "Yes"
+  - q: "Do you have experience with Kafka?"
+    a: "Yes"
+  - q: "Do you have experience with Redis?"
+    a: "Yes"
+  - q: "Do you have experience with Docker?"
+    a: "Yes"
+  - q: "Sponsorship"
+    a: "No"
+  - q: "Cover letter"
+    a: "Please find my resume attached. I am a Full Stack Engineer with 6 years of experience in Node.js, React, TypeScript, and cloud platforms. I am excited about this opportunity and confident I can contribute from day one."
+
+  # ── Portfolio / links ─────────────────────────────────────
+  - q: "online portfolio url"
+    a: "YOUR_PORTFOLIO_URL"
+  - q: "portfolio url"
+    a: "YOUR_PORTFOLIO_URL"
+  - q: "portfolio link"
+    a: "YOUR_PORTFOLIO_URL"
+  - q: "portfolio"
+    a: "YOUR_PORTFOLIO_URL"
+  - q: "website"
+    a: "YOUR_PORTFOLIO_URL"
+  - q: "personal website"
+    a: "YOUR_PORTFOLIO_URL"
+
+  # ── Experience dropdowns ───────────────────────────────────
+  - q: "total years of professional experience"
+    a: "6"
+  - q: "years of professional experience"
+    a: "6"
+  - q: "total additional months of experience"
+    a: "0"
+  - q: "additional months of experience"
+    a: "0"
+
+  # ── Compensation (plain number, no currency suffix) ────────
+  - q: "current compensation"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "current salary"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "current ctc"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "cctc"
+    a: "YOUR_CURRENT_CTC_INR"
+  - q: "ectc"
+    a: "YOUR_EXPECTED_CTC_INR"
+  - q: "your ectc"
+    a: "YOUR_EXPECTED_CTC_INR"
+  - q: "expected compensation"
+    a: "YOUR_EXPECTED_CTC_INR"
+
+  # ── Total IT / work experience ─────────────────────────────
+  - q: "total it experience"
+    a: "6"
+  - q: "total work experience"
+    a: "6"
+  - q: "overall experience"
+    a: "6"
+  - q: "total experience"
+    a: "6"
